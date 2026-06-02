@@ -1,0 +1,59 @@
+<form method="POST" action="{% url 'editEmp' id %}">
+  {% csrf_token %}
+  <div class="modal-header">
+    <h5 class="modal-title" id="empModalLabel">Edit Employee</h5>
+    <button
+      type="button"
+      class="btn-close"
+      data-bs-dismiss="modal"
+      aria-label="Close"
+    ></button>
+  </div>
+  <div class="modal-body">
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Name<span style="color: red">*</span></label>
+        {{form.name}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label"
+          >Position<span style="color: red">*</span></label
+        >
+        {{form.position}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label"
+          >Office<span style="color: red">*</span></label
+        >
+        {{form.office}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Age<span style="color: red">*</span></label>
+        {{form.age}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label"
+          >Start Date<span style="color: red">*</span></label
+        >
+        {{form.start_date}}
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label"
+          >Salary<span style="color: red">*</span></label
+        >
+        {{form.salary}}
+      </div>
+    </div>
+  </div>
+  <div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+      Close
+    </button>
+    <button type="summit" class="btn btn-primary">Update changes</button>
+  </div>
+</form>
